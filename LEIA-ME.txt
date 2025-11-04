@@ -1,0 +1,4 @@
+1 - Descompactar o arquivo ZIP
+2 - Acessar a pasta descompactada
+3 - Executar o arquivo "index.html" onde será aberto pagina web
+4 - Navegar pelo projeto utilizando os sliders.
